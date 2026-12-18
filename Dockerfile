@@ -1,4 +1,4 @@
 FROM nginx
 
-copy ./index.html /usr/share/html/index.html
-expose 80
+COPY ./index.html /usr/share/html/index.html
+EXPOSE 80
